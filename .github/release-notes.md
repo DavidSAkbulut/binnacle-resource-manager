@@ -30,7 +30,7 @@ These binaries are **not code-signed or notarized**, so the operating system wil
   `xattr -dr com.apple.quarantine /Applications/Binnacle.app`
 - **Linux** — no signing prompts; AppImage only needs the executable bit.
 
-Only download from this releases page. Every file is built from tag `{{TAG}}` by the public [GitHub Actions workflow](https://github.com/smyrna-pergamum/binnacle-resource-manager/actions/workflows/build.yml).
+Only download from this releases page. Every file is built from tag `{{TAG}}` by the public [GitHub Actions workflow](https://github.com/DavidSAkbulut/binnacle-resource-manager/actions/workflows/build.yml).
 
 ## Notes
 

@@ -7,11 +7,11 @@
   "author": "smyrna-pergamum",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/smyrna-pergamum/binnacle-resource-manager.git"
+    "url": "git+https://github.com/DavidSAkbulut/binnacle-resource-manager.git"
   },
-  "homepage": "https://github.com/smyrna-pergamum/binnacle-resource-manager#readme",
+  "homepage": "https://github.com/DavidSAkbulut/binnacle-resource-manager#readme",
   "bugs": {
-    "url": "https://github.com/smyrna-pergamum/binnacle-resource-manager/issues"
+    "url": "https://github.com/DavidSAkbulut/binnacle-resource-manager/issues"
   },
   "type": "module",
   "scripts": {

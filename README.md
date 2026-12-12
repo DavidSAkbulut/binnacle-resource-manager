@@ -4,8 +4,8 @@
 <p align="center"><b>System &amp; AI Resource Control Center</b><br>Windows · Linux · macOS — Tauri 2 + Rust + vanilla JS</p>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
-  <a href="https://github.com/smyrna-pergamum/binnacle-resource-manager/actions/workflows/build.yml"><img src="https://github.com/smyrna-pergamum/binnacle-resource-manager/actions/workflows/build.yml/badge.svg" alt="build"></a>
-  <a href="https://github.com/smyrna-pergamum/binnacle-resource-manager/releases/latest"><img src="https://img.shields.io/github/v/release/smyrna-pergamum/binnacle-resource-manager?label=download" alt="latest release"></a>
+  <a href="https://github.com/DavidSAkbulut/binnacle-resource-manager/actions/workflows/build.yml"><img src="https://github.com/DavidSAkbulut/binnacle-resource-manager/actions/workflows/build.yml/badge.svg" alt="build"></a>
+  <a href="https://github.com/DavidSAkbulut/binnacle-resource-manager/releases/latest"><img src="https://img.shields.io/github/v/release/DavidSAkbulut/binnacle-resource-manager?label=download" alt="latest release"></a>
 </p>
 
 > **Binnacle**, gemilerde pusulanın ve seyir göstergelerinin durduğu dikmedir; kaptan geminin durumunu tek bakışta oradan okur.
@@ -19,7 +19,7 @@ Binnacle bir Task Manager klonu değildir: izleme + analiz (Bottleneck Hunter, M
 
 ## İndir
 
-Hazır kurulum dosyaları **[Releases → en son sürüm](https://github.com/smyrna-pergamum/binnacle-resource-manager/releases/latest)** sayfasındadır:
+Hazır kurulum dosyaları **[Releases → en son sürüm](https://github.com/DavidSAkbulut/binnacle-resource-manager/releases/latest)** sayfasındadır:
 
 | Platform | Dosya |
 |---|---|
